@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "extractmd": {
+      "type": "http",
+      "url": "https://extractmd.io/api/v1/mcp"
+    }
+  }
+}
