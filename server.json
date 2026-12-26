@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.andeglenderson/extractmd",
+  "title": "extractmd.io Chat & Evidence Timeline MCP",
+  "description": "Parse messy WhatsApp/Telegram/WeChat exports into cited, SHA-256 anchored timelines & workspaces.",
+  "version": "2.0.0",
+  "websiteUrl": "https://extractmd.io",
+  "repository": {
+    "url": "https://github.com/andeglenderson/extractmd-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://extractmd.io/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://extractmd.io/api/v1/mcp"
+    }
+  ]
+}
