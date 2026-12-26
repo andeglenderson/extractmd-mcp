@@ -14,3 +14,23 @@ Remote Streamable HTTP MCP server for turning exported WhatsApp, Telegram, WeCha
 ### Claude Code
 ```bash
 claude mcp add --transport http extractmd https://extractmd.io/api/v1/mcp
+```
+
+### MCP JSON Config (Streamable HTTP)
+```json
+{
+  "mcpServers": {
+    "extractmd": {
+      "type": "http",
+      "url": "https://extractmd.io/api/v1/mcp"
+    }
+  }
+}
+```
+
+## Links
+- **MCP Endpoint:** `https://extractmd.io/api/v1/mcp`
+- **Docs:** https://extractmd.io/docs/protocol
+- **Privacy:** https://extractmd.io/privacy
+- **Terms:** https://extractmd.io/terms
+- **Verifier:** https://extractmd.io/verify
